@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../**/*.jsx';
+
+@theme {
+    --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    --color-ink: #1f1916;
+    --color-paper: #f5ede2;
+    --color-surface: rgba(255, 248, 240, 0.72);
+    --color-surface-strong: rgba(255, 252, 247, 0.9);
+    --color-border: rgba(122, 89, 61, 0.16);
+    --color-accent: #8f4f2b;
+    --color-accent-dark: #6f3b1e;
+    --color-muted: #6e5f55;
+    --color-success: #2f6a49;
+    --color-danger: #b4473f;
+}
+
+html,
+body,
+#app {
+    min-height: 100%;
+}
+
+body {
+    background:
+        radial-gradient(circle at top left, rgba(212, 144, 93, 0.26), transparent 24%),
+        radial-gradient(circle at top right, rgba(255, 255, 255, 0.45), transparent 30%),
+        linear-gradient(135deg, #f3e9dd 0%, #efe4d6 42%, #f6efe6 100%);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+}
